@@ -1,0 +1,298 @@
+@import url(../main.css);
+
+.menu {
+    width: 100%;
+    height: 37px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text {
+    display: flex;
+    gap: 16px;
+}
+
+header {
+    width: 1260px;
+    margin: 0 auto;
+    padding-top: 14px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+header input {
+    width: 400px;
+    height: 48px;
+    border-radius: 100px;
+    padding-left: 24px;
+    border: 1px #C8C9CB solid;
+}
+
+header input::placeholder {
+    color: #C8C9CB;
+}
+
+header button {
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 100px;
+}
+
+header .text {
+    display: flex;
+    align-items: center;
+}
+
+.small-form {
+    display: flex;
+    gap: 10px;
+}
+
+.navbar {
+    margin: 0 auto;
+    padding-top: 14px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.hover-underline {
+    font-size: 2rem;
+    color: #ffffff;
+    position: relative;
+    display: inline-block;
+}
+
+.hover-underline::after,
+.hover-underline::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(to right, #17AF26);
+    bottom: -1px;
+    left: 0;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: 0.2s;
+}
+
+.hover-underline::before {
+    transform-origin: left;
+}
+
+.hover-underline:hover::after,
+.hover-underline:hover::before {
+    transform: scaleX(1);
+}
+
+.hero {
+    width: 1260px;
+    padding-top: 14px;
+    position: absolute;
+}
+
+.hero .div {
+    width: 100%;
+    position: absolute;
+    bottom: 200px;
+    padding-left: 136px;
+}
+
+.hero img {
+    width: 1526.7px;
+    height: 720px;
+    margin: 0 auto;
+}
+
+.hero .div .fgh {
+    letter-spacing: 4px;
+}
+
+.hero .div .dfg {
+    font-size: 18px;
+}
+
+.hero .div .h1 {
+    width: 53%;
+}
+
+.hero .div .h4 {
+    transform: translateY(24px);
+}
+
+.hero .div .asd {
+    transform: translateY(102px);
+}
+
+.hero .div .box {
+    display: flex;
+    gap: 64px;
+}
+
+.hero .div button {
+    width: 185px;
+    height: 64px;
+    border: none;
+    border-radius: 100px;
+    transform: translateY(140px);
+}
+
+.list {
+    width: 100%;
+    height: 356px;
+    margin-top: 14px;
+    padding-top: 80px;
+    margin-top: 730px;
+}
+
+.list1 {
+    width: 1260px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #05422c65;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #05422C;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #05422C;
+}
+
+.div1 {
+    width: 33%;
+    display: flex;
+    gap: 24px;
+}
+
+.white-bgr {
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+}
+
+.white-bgr img {
+    transform: translate(22px);
+    margin-top: 22px;
+}
+
+.box1 .h6 {
+    width: 292px;
+}
+
+.box1 {
+    display: grid;
+    row-gap: 16px;
+}
+
+.medicine {
+    padding-top: 120px;
+    width: 1260px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    display: grid !important;
+}
+
+.medicine .h1 {
+    width: 75%;
+}
+
+.medicine .divs {
+    padding-top: 64px;
+    display: flex;
+    justify-content: space-between;
+    width: 1260px;
+}
+
+.medicine .divs .div1 {
+    border: 0.1px #e2e7f0 solid;
+    border-radius: 100px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: none;
+}
+
+.medicine .divs .div1:focus {
+    border: 2px #0d593d solid;
+    border-radius: 100px;
+    background: none;
+}
+
+.medicine .medivs {
+    display: grid;
+    place-items: center;
+}
+
+.medicine .div {
+    padding-top: 64px;
+}
+
+.customer {
+    width: 1260px;
+    margin: 0 auto;
+    padding-top: 136px;
+}
+
+.customer .div {
+    padding-top: 64px;
+    width: 379px;
+    min-height: 424px;
+    background-color: #05422C;
+    border-radius: 16px;
+    padding: 40px;
+}
+
+.customer .div .h2 {
+    line-height: 120%;
+}
+
+.customer .div .hr {
+    width: 100%;
+    border-top: 1px rgba(52, 102, 84, 1) solid;
+    margin-top: 32px;
+    margin-bottom: 32px;
+}
+
+.customer .div .lightgreen_opacity {
+    padding-bottom: 32px;
+}
+
+.customer .div .h6 {
+    padding-bottom: 16px;
+}
+
+footer {
+    width: 100%;
+    height: 934px;
+    margin-top: 64px;
+    background: linear-gradient(180deg,rgba(26, 30, 38, 1) 0%, rgba(0, 0, 0, 1) 100%);
+}
+.footer {
+    width: 1260px;
+    margin: 0 auto;
+    padding-top: 32px;
+}
+
+.footer .div1 {
+    display: grid;
+}
+
+.footer .div1 .h6 {
+    width: 276px;
+}

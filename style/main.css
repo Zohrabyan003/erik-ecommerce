@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Dancing+Script:wght@400..700&family=Emblema+One&family=Grechen+Fuemen&family=Lexend:wght@100..900&family=Liter&family=Roboto:ital,wght@0,100..900;1,100..900&family=Satisfy&family=Work+Sans:ital,wght@0,100..900;1,100..900&family=Yellowtail&display=swap');
+@import url(pages/home.css);
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.darkgray {
+    color: #46494F;
+}
+
+.lightwhite {
+    color: #ffffffb3;
+}
+
+.white {
+    color: #ffffff;
+}
+
+.darkgreen {
+    color: #05422C;
+}
+
+.lightgreen {
+    color: #17AF26;
+}
+
+.lightgreen_opacity {
+    color: #346654;
+}
+
+.black {
+    color: #1A1E26;
+}
+
+.gray {
+    color: #717378;
+}
+
+.lightgray {
+    color: #C8C9CB;
+}
+
+.yellow {
+    color: #F2BC1B;
+}
+
+.red {
+    color: #EB2606;
+}
+
+.white-bgr {
+    background-color: #ffffff;
+}
+
+.darkgreen-bgr {
+    background-color: #05422C;
+}
+
+.lightgreen-bgr {
+    background-color: #17AF26;
+}
+
+.lightlightgreen-bgr {
+    background-color: #F2F6F4;
+}
+
+.black-bgr {
+    background-color: #1A1E26;
+}
+
+
+.gray-bgr {
+    background-color: #717378;
+}
+
+.lightgray-bgr {
+    background-color: #C8C9CB;
+}
+
+.yellow-bgr {
+    background-color: #F2BC1B;
+}
+
+.red-bgr {
+    background-color: #EB2606;
+}
+
+.blueblack-bgr {
+    background-color: #01100B;
+}
+
+.blueblack {
+    color: #01100B;
+}
+
+.h1 {
+    font-size: 64px;
+    font-family: "Liter", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+    font-weight: 600;
+}
+    
+.h6 {
+    font-size: 16px;
+    font-family: "Liter", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.h4 {
+    font-size: 24px;
+    font-family: "Liter", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.h7 {
+    font-size: 12px;
+    font-family: "Liter", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.h2 {
+    font-size: 32px;
+    font-family: "Liter", sans-serif;
+    font-weight: bold;
+    font-style: normal;
+}
+
+.a {
+    text-decoration: none;
+}
